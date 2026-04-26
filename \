@@ -1,0 +1,2 @@
+lis=("apple","mango",23,40)
+print(lis[0])

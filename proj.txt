@@ -1,0 +1,18 @@
+calculator making in every mathod
+rock paper secior make in every mathod
+number gassing game
+password generator
+quiz app
+weathor app
+contect book
+tic tac toe
+hang man game
+currency converator
+alarm clock
+mad libs generator
+simple web scrapor
+expence tracor
+url shortner
+flash card study app
+file organizer
+stock price trackor
